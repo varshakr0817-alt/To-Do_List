@@ -53,3 +53,9 @@ function addTask() {
 }
 
 displayTasks();
+// Allow users to add tasks by pressing Enter
+document.getElementById("taskInput").addEventListener("keydown", function (event) {
+    if (event.key === "Enter") {
+        addTask();
+    }
+});
